@@ -13,11 +13,19 @@
 
 Git is a software used for tracking changes in any set of files, typically used for organising work amongst programmers collaboratively developing code during software development.
 
-2. What is commit, push and pull
-3. What is clone
-4. What is branching
-5. What is a pull request
-6. What is an Issue
+**2. What is commit, push and pull**
+
+
+**3. What is clone**
+
+
+**4. What is branching**
+
+
+**5. What is a pull request**
+
+
+**6. What is an Issue**
 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
