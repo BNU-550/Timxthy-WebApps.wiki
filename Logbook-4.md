@@ -15,7 +15,7 @@
 Minification is the procedure of minimizing code and markup in your web pages and script files. It is one of the key methods used to decrease load intervals and bandwidth usage on websites. Minification noticeably improves site speed and accessibility, directly converting into a superior user experience.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
-Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+Bootstrap is a free and open-source front-end development framework for the construction of websites and web apps. In computers, the term bootstrap translates to boot (Which means to load a program into a computer using a significantly lesser initial program to load into a chosen program (which is usually an operating system).
 
 [INSERT ANSWER HERE]
 
