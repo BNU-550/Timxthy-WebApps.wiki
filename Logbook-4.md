@@ -12,7 +12,7 @@
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Minification is the procedure of minimizing code and markup in your web pages and script files. It is one of the key methods used to decrease load intervals and bandwidth usage on websites. Minification noticeably improves site speed and accessibility, directly converting into a superior user experience.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
