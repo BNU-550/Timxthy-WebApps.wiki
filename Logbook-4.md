@@ -10,6 +10,7 @@
 
 
 **1. What is it?**
+
 Git is a software used for tracking changes in any set of files, typically used for organising work amongst programmers collaboratively developing code during software development.
 
 2. What is commit, push and pull
