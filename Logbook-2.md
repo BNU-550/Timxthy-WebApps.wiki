@@ -80,7 +80,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Entity Framework enables us to use LINQ queries (C#/VB.NET) to extract data from the underlying database. The database will translate this LINQ queries to the database-specific query language (e.g. SQL for a relational database). EF also enables us to perform raw SQL queries directly to the database.
 
 ## Question 6 (6 marks)
 
