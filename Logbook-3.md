@@ -21,6 +21,8 @@ Explain what over posting is and how to protect against it.
 
 Overposting happens during the model binding stage of a Razor Pages request. It occurs when a user sends data in a request that you weren't expecting to recieve, and that data is used to modify state on the server.
 
+A solution to prevent over-posting is by using a Bind Attribute. For example, A student entity could include a Secret property that would not allow the web page to set.
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
