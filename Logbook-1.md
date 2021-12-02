@@ -9,7 +9,7 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-[Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/RazorCurrencyC)
+[Code](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/Pages/Index.cshtml)
 
 Sign Up
 
@@ -30,7 +30,13 @@ Required Name
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Currency](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/Pages/CConvert.cshtml)
+
+![Currency Converter](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled%204.jpg)
+
+![Currency Converter](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled%205.jpg)
+
+![Negative](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled%206.jpg)
 
 
 
