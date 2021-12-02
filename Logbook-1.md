@@ -11,8 +11,17 @@ is entered.
 
 [Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/RazorCurrencyC)
 
+Log IN
 
-![Log In](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled.jpg)  
+![Log In](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled.jpg)
+ 
+Required E-mail
+
+![Required E-mail](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled%202.jpg) 
+
+Required Name
+
+![Required Name](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled%203.jpg)
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
 
@@ -23,7 +32,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+
 
 ## Question 3 (2 markS)
 
