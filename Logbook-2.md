@@ -92,7 +92,8 @@ Model First: This defines your model in an Entity Framework designer which then 
 
 Code First: You start with the domain of your app and start building classes for your Domain Entity.
 
-[INSERT ANSWER HERE]
+
+Each of these concepts differ from one another.  Database first reverses a model from an existing database. Which is its only command. Model First uses SQL which does not use code to test the different uses of databases and Code First is using only code to successfully build a working domain.
 
 ## Question 7 (2 mark): 
 
