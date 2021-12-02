@@ -40,7 +40,8 @@ Bootstrap is a free and open-source front-end development framework for the cons
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Both the login and sign up are built into the program. Additionally, it is an open-sourced  server-side web-application framework which is used in web development to construct dynamic web pages.
+
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
