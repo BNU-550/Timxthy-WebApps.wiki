@@ -35,7 +35,6 @@ Minification is the procedure of minimizing code and markup in your web pages an
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Bootstrap is a free and open-source front-end development framework for the construction of websites and web apps. In computers, the term bootstrap translates to boot (Which means to load a program into a computer using a significantly lesser initial program to load into a chosen program (which is usually an operating system).
 
-[INSERT ANSWER HERE]
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
