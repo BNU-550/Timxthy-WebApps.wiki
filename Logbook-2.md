@@ -85,11 +85,12 @@ Entity Framework enables us to use LINQ queries (C#/VB.NET) to extract data from
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
 
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
+Database First: This allows you to reverse engineer a model from an existing database.
+
+Model First: This defines your model in an Entity Framework designer which then generates SQL. This will build a database schema to monitor your model and then perform SQL which creates a schema in your database.
+
+Code First: You start with the domain of your app and start building classes for your Domain Entity.
 
 [INSERT ANSWER HERE]
 
