@@ -51,7 +51,7 @@ Both the login and sign up are built into the program. Additionally, it is an op
 }
 ```
 
-[INSERT ANSWER HERE]
+This is a ternary operator. It can be used as if-else or in C#
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
