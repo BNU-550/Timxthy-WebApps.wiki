@@ -15,18 +15,25 @@ Git is a software used for tracking changes in any set of files, typically used 
 
 **2. What is commit, push and pull**
 
+Commit captures the current phase of your program, the Push function transfers all files and code to your repository and pull is to get request any file that you desire to change.
+
 
 **3. What is clone**
 
+A git clone is mainly used to point to an existing repository and make a copy of that repository at a new directory, at an alternative location.
 
 **4. What is branching**
 
+Branching represents a series of commits.
 
 **5. What is a pull request**
+
+This is when another coder wishes to view your code.
 
 
 **6. What is an Issue**
 
+Git issues is a tracking tool that is built into your repository
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
