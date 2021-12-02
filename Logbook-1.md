@@ -11,7 +11,7 @@ is entered.
 
 [Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/RazorCurrencyC)
 
-Log IN
+Sign Up
 
 ![Log In](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorCurrencyC/CurrencyImages/Untitled.jpg)
  
