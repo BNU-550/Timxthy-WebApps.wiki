@@ -54,9 +54,19 @@ This is a ternary operator. It can be used as if-else or in C#
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
-a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
-b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
-c) Can you use C# code in your Views? (yes/no – and then explain)
-d) Explain the MVVM design pattern used by Razor Pages
+**a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm.** 
+A model is the representation of information being sent to the Controller, the information within a View or the representation of domain explicit entities.
 
-[INSERT ANSWERS HERE]
+A Views is the demonstration of a model in a specific format.
+
+A Controller is responsible for monitoring the flow of the application execution.
+
+
+**b) Where should your business logic predominantly reside (Models, Views, or Controllers)?**
+It should reside within the Contoller.
+
+**c) Can you use C# code in your Views? (yes/no – and then explain)**
+Yes you can, because it is a cshtml folder.
+
+**d) Explain the MVVM design pattern used by Razor Pages**
+The ‘MVVM design pattern’ is related to applications where the View and model share the same layer.
