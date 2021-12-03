@@ -16,8 +16,11 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/RazorMovies)
+
+![3 Movies](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorMovies/RPM-Images/Screenshot%202021-12-03%20023359.png)
+
+![Models](https://github.com/BNU-550/Timxthy-WebApps/blob/main/RazorMovies/RPM-Images/Screenshot%202021-12-03%20023533.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
