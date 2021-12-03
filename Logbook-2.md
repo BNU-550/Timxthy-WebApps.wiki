@@ -38,8 +38,11 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/MvcMovie)
+
+![main](https://github.com/BNU-550/Timxthy-WebApps/blob/main/MvcMovie/MVC-IMAGE/Screenshot%202021-12-03%20055831.png)
+
+![proof](https://github.com/BNU-550/Timxthy-WebApps/blob/main/MvcMovie/MVC-IMAGE/Screenshot%202021-12-03%20060050.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
