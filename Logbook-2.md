@@ -80,8 +80,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Code](https://github.com/BNU-550/Timxthy-WebApps/tree/main/ContosoUniversity)
 
 ## Question 5 (1 mark)
 
