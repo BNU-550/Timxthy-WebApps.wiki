@@ -48,6 +48,8 @@ Explain why it would not be advantageous to build your own user registration and
 
 Both the login and sign up are built into the program. Additionally, it is an open-sourced  server-side web-application framework which is used in web development to construct dynamic web pages.
 
+This would also take time and energy when the process has been completed for you
+
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -57,7 +59,7 @@ Both the login and sign up are built into the program. Additionally, it is an op
 }
 ```
 
-This is a ternary operator. It can be used as if-else or in C#
+means that the the value can be nullable
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
